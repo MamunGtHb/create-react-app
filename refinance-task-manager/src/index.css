@@ -1,0 +1,62 @@
+:root {
+  --primary: #1a3c5e;
+  --primary-light: #2d5986;
+  --primary-faint: #e8f0f8;
+  --accent: #0d7a5f;
+  --accent-light: #e6f4f1;
+  --warning: #c85f00;
+  --warning-light: #fff3e6;
+  --danger: #b91c1c;
+  --danger-light: #fef2f2;
+  --bg: #f0f4f8;
+  --surface: #ffffff;
+  --border: #d1dbe6;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+  /* Phase colours */
+  --phase-preparation: #6366f1;
+  --phase-documents: #0891b2;
+  --phase-research: #7c3aed;
+  --phase-application: #0d7a5f;
+  --phase-assessment: #d97706;
+  --phase-approval: #c85f00;
+  --phase-settlement: #1a3c5e;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+a {
+  color: var(--primary);
+}
